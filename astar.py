@@ -34,7 +34,7 @@ for neighbor in get_neighbors(current):
 # Return empty path if no route is found
 return [], 0, len(visited)
 # Test the algorithm independently
-if name == "main":
+if __name__ == "main":
 test_cases = [
 ("Jeddah", "Riyadh"),
 ("Al Baha", "Dammam"),
